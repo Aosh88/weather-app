@@ -1,0 +1,22 @@
+.weather-app
+{
+  font-family: sans-serif;
+  text-align: center;
+  padding: 2rem;
+}
+
+input, button {
+  padding: 0.5rem;
+  font-size: 1rem;
+}
+
+button {
+  margin-left: 0.5rem;
+  cursor: pointer;
+}
+
+body
+{
+  background-color: teal;
+  color: black;
+}
